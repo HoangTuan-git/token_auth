@@ -54,10 +54,12 @@ Server runs at: `http://localhost:3000`
 - Success response (200):
 ```json
 { "token": "<JWT_TOKEN>" }
+
 ```
+![alt text](<img/Screenshot 2025-09-27 150746.png>)
 - Notes:
   - If the email does not exist or the password is wrong, you will get a 400 error.
-![alt text](<img/Screenshot 2025-09-27 150746.png>)
+
 ### 3) Get Profile (Protected)
 - Method: GET
 - URL: `/profile`
